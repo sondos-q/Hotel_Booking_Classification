@@ -1,4 +1,4 @@
-# Hotel Booking Cancellation Predictor
+# Hotel Booking Cancellation Predictor 
 
 A machine learning classifier that predicts whether a hotel reservation will be **cancelled or not**, trained on 36,000+ booking records.
 
